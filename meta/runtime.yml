@@ -1,0 +1,8 @@
+---
+requires_ansible: ">=2.15.0"
+action_groups:
+  vrp:
+    - vrp_command
+    - vrp_config
+    - vrp_facts
+    - vrp_vlan
