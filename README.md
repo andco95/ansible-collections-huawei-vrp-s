@@ -159,3 +159,8 @@ Things to verify first:
   ```yaml
   ansible_ssh_common_args: "-o KexAlgorithms=+diffie-hellman-group14-sha1 -o HostKeyAlgorithms=+ssh-rsa"
   ```
+
+## License
+
+GNU General Public License v3.0 or later.
+See [LICENSE](LICENSE) to see the full text.
