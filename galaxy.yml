@@ -3,7 +3,7 @@ name: huawei_vrp
 version: 0.1.0
 readme: README.md
 authors:
-  - you
+  - andco95
 description: Ansible collection for Huawei S-series switches (VRP), e.g. S5735
 license:
   - GPL-3.0-or-later
@@ -15,3 +15,4 @@ tags:
 dependencies:
   ansible.netcommon: ">=5.0.0"
 repository: ""
+license: [GPL-3.0-or-later]
