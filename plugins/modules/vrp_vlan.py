@@ -1,4 +1,8 @@
 #!/usr/bin/python
+
+# Copyright: (c) 2026, andco95
+# GNU General Public License v3.0+ (see LICENSE or https://www.gnu.org/licenses/gpl-3.0.txt)
+
 from __future__ import absolute_import, division, print_function
 
 __metaclass__ = type
@@ -30,7 +34,7 @@ options:
     type: str
     choices: [never, modified, always]
     default: never
-author: local
+author: andco95
 """
 
 EXAMPLES = r"""

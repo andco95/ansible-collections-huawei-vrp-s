@@ -1,4 +1,8 @@
 #!/usr/bin/python
+
+# Copyright: (c) 2026, andco95
+# GNU General Public License v3.0+ (see LICENSE or https://www.gnu.org/licenses/gpl-3.0.txt)
+
 from __future__ import absolute_import, division, print_function
 
 __metaclass__ = type
@@ -16,7 +20,7 @@ options:
     type: list
     elements: str
     required: true
-author: local
+author: andco95
 notes:
   - Requires C(ansible_connection=ansible.netcommon.network_cli) and C(ansible_network_os=andco95.huawei_vrp.vrp).
 """
