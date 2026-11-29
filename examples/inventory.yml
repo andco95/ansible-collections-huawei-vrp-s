@@ -1,0 +1,14 @@
+all:
+  children:
+    huawei_switches:
+      hosts:
+        s5735-01:
+          ansible_host: 10.254.254.6
+      vars:
+        ansible_connection: ansible.netcommon.network_cli
+        ansible_network_os: andco95.huawei_vrp.vrp
+        ansible_user: admin
+        #use ansible vault or --ask-pass to avoid storing passwords in plaintext
+        #or "{{ vault_switch_password }}"
+        ansible_command_timeout: 60
+        #if the connection fails during the KEX/host key phase, see the README (Troubleshooting section)
