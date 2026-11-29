@@ -1,0 +1,27 @@
+---
+- name: Basic configuration of Huawei switches S-series
+  hosts: huawei_switches
+  gather_facts: false
+  tasks:
+    - name: Gather facts
+      andco95.huawei_vrp.vrp_facts:
+
+    - name: Show model and version
+      ansible.builtin.debug:
+        msg: "{{ ansible_net_model | default('?') }} - VRP {{ ansible_net_version | default('?') }}"
+
+    - name: Management VLAN
+      andco95.huawei_vrp.vrp_vlan:
+        vlan_id: 100
+        description: MGMT
+        save_when: modified
+
+    - name: Access port configuration
+      andco95.huawei_vrp.vrp_config:
+        parents:
+          - interface GE1/0/1
+        lines:
+          - description server01
+          - port link-type access
+          - port default vlan 100
+        save_when: modified
